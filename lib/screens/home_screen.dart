@@ -37,7 +37,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Lab L4 · 67110643')),
+      appBar: AppBar(title: const Text('Lab L4 67110643')),
       body: ListView(
         children: [
           for (final task in _tasks)

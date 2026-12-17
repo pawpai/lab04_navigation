@@ -38,7 +38,7 @@ class _DetailScreenState extends State<DetailScreen> {
         title: Row(
           children: [
             Flexible(child: Text(task.title, overflow: TextOverflow.ellipsis)),
-            const Text(' · 67110643'),
+            const Text(' 67110643'),
           ],
         ),
       ),
